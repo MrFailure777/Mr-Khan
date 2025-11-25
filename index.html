@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Md Azijur Rahaman | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+<header class="navbar">
+  <div class="logo">Mr. <span>Khan</span></div>
+
+  <!-- Hamburger -->
+  <div class="menu-btn" id="menu-btn">☰</div>
+
+  <nav>
+    <ul id="menu-list">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#hire">Hire Me</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+
+  <!-- Hero Section -->
+  <section id="home" class="home">
+    <div class="hero-container">
+      <div class="hero-text">
+        <h1>Hello, I'm <br><span><span>Md Azijur Rahaman</span></span></h1>
+        <h3><span style="color: rgb(53, 220, 53);">Vice President </span>| Beekay Steel Ltd.</h3>
+        <p>Building stronger foundations by combining decades of steel industry expertise with a vision for smart and sustainable growth.</p>
+        <div class="hero-buttons">
+          <a href="cv/Md_Azijur_Rahaman.pdf" download class="btn">Download CV</a>
+          <a href="#hire" class="btn btn-alt">Hire Me</a>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="./img/khan.jpg" alt="Md_Azijur_Rahaman">
+      </div>
+    </div>
+  </section>
+
+
+
+ <!-- Projects Section -->
+<section id="projects" class="projects">
+  <h2>Work Profile & Major Achievements</h2>
+  <div class="project-list">
+
+    <div class="project-card">
+      <img src="https://images.unsplash.com/photo-1581090700227-1e37b190418e?auto=format&fit=crop&w=800&q=60" alt="">
+      <h3>Production & Team Management</h3>
+      <p>
+        Managed over 1200 employees and contract workers to increase production while maintaining strict quality standards.
+        Enhanced plant efficiency and productivity through effective leadership and structured workflow systems.
+      </p>
+      <a href="#" class="btn-sm">View Details</a>
+    </div>
+
+    <div class="project-card">
+      <img src="https://plus.unsplash.com/premium_photo-1661963247622-be10e1ea2c25?auto=format&fit=crop&q=60&w=600" alt="">
+      <h3>Cost Control & Process Optimization</h3>
+      <p>
+        Reduced operational costs by applying technical and commercial cost-cutting measures.
+        Standardized charge mix methods and optimized semi-finished and finished goods inventory through data-based evaluation.
+      </p>
+      <a href="#" class="btn-sm">View Details</a>
+    </div>
+
+    <div class="project-card">
+      <img src="https://images.unsplash.com/photo-1496247749665-49cf5b1022e9?auto=format&fit=crop&q=60&w=600" alt="">
+      <h3>Technology Upgradation & Productivity</h3>
+      <p>
+        Improved kiln and steel melting shop performance by driving technology upgrades and process enhancements.
+        Led multiple plant modification projects that increased production capacity and operational stability.
+      </p>
+      <a href="#" class="btn-sm">View Details</a>
+    </div>
+
+    <div class="project-card">
+      <img src="https://images.unsplash.com/photo-1608303588026-884930af2559?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8cGxhbm5pbmd8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600" alt="">
+      <h3>Strategic Planning & Sustainability</h3>
+      <p>
+        Directed strategic initiatives for capacity expansion, backward integration, and power generation through WHRB systems.
+        Promoted sustainable operations by managing emissions and engaging with government and industry bodies for policy advocacy.
+      </p>
+      <a href="#" class="btn-sm">View Details</a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- About Section -->
+<section id="about" class="about">
+  <h2>About Me</h2>
+  <div class="about-content">
+    <p>
+      A performance-driven leader in the steel industry with extensive experience in managing large-scale operations, production units, and cross-functional teams. Focused on achieving the highest efficiency, quality, and safety standards through disciplined execution and technical excellence.
+    </p>
+    <p>
+      Successfully handled overall operations of DRI, CPP, and SMS divisions to deliver record performance in production, steam flow, and product quality. Committed to preventive maintenance, cost control, environmental compliance, and continuous improvement across all operational areas.
+    </p>
+
+    <h3>Core Achievements</h3>
+    <ul>
+      <li>Achieved highest production and steam flow levels.</li>
+      <li>Delivered consistent product quality meeting all specifications.</li>
+      <li>Ensured acceptable campaign performance with minimum breakdowns.</li>
+      <li>Maintained pollution control and housekeeping standards.</li>
+      <li>Reduced store costs through efficient inventory management.</li>
+      <li>Implemented preventive maintenance programs to minimize downtime.</li>
+      <li>Controlled operational costs while improving overall plant reliability.</li>
+      <li>Oversaw all divisions including DRI, CPP, and SMS for synchronized output.</li>
+    </ul>
+
+    <div class="skills">
+      <span>Production Optimization</span>
+      <span>Cost Control</span>
+      <span>Preventive Maintenance</span>
+      <span>Environmental Compliance</span>
+      <span>Team Leadership</span>
+      <span>Operational Excellence</span>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- Hire Me Section -->
+<section id="hire" class="hire">
+  <h2>Hire Me</h2>
+  <form id="hireForm">
+    <input type="text" id="name" placeholder="Your Name" required />
+    <input type="email" id="email" placeholder="Your Email" required />
+    <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit" class="btn">Send Message</button>
+  </form>
+  <p id="form-status"></p>
+
+  <!-- EmailJS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script>
+    (function() {
+      emailjs.init("YOUR_PUBLIC_KEY"); // Replace with your EmailJS Public Key
+    })();
+
+    const form = document.getElementById("hireForm");
+    const status = document.getElementById("form-status");
+
+    form.addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const params = {
+        from_name: document.getElementById("name").value,
+        from_email: document.getElementById("email").value,
+        message: document.getElementById("message").value
+      };
+
+      emailjs.send("YOUR_SERVICE_ID", "YOUR_TEMPLATE_ID", params)
+        .then(() => {
+          status.textContent = "Message sent successfully.";
+          status.style.color = "green";
+          form.reset();
+        }, (error) => {
+          status.textContent = "Failed to send message. Try again.";
+          status.style.color = "red";
+        });
+    });
+  </script>
+</section>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 Md Azijur Rahaman | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
